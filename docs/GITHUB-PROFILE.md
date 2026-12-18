@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tyrielmm-bot/-RGL-System-Monitor/main/docs/rgl-avatar.png" width="160" alt="RGL Retro Gaming Lab logo">
+  <img src="https://raw.githubusercontent.com/RGL-Ai-Lab/-RGL-System-Monitor/main/docs/rgl-avatar.png" width="160" alt="RGL Retro Gaming Lab logo">
 </p>
 
 <h1 align="center">RGL · Retro Gaming Lab</h1>
@@ -23,15 +23,15 @@ I build and test tools in my own lab before sharing them with the community.
 
 ## Featured open-source projects
 
-<a href="https://github.com/tyrielmm-bot/-RGL-System-Monitor"><img width="100%" src="https://raw.githubusercontent.com/tyrielmm-bot/-RGL-System-Monitor/main/docs/banner.svg" alt="RGL System Monitor"></a>
+<a href="https://github.com/RGL-Ai-Lab/-RGL-System-Monitor"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/-RGL-System-Monitor/main/docs/banner.svg" alt="RGL System Monitor"></a>
 
 Native Swift desktop monitor for Apple Silicon: CPU, GPU, memory, storage, network and battery telemetry.
-[Source and installation](https://github.com/tyrielmm-bot/-RGL-System-Monitor) · [Download ARM64 ZIP](https://raw.githubusercontent.com/tyrielmm-bot/-RGL-System-Monitor/main/downloads/RGL-System-Monitor-1.0.0-arm64.zip)
+[Source and installation](https://github.com/RGL-Ai-Lab/-RGL-System-Monitor) · [Download ARM64 ZIP](https://raw.githubusercontent.com/RGL-Ai-Lab/-RGL-System-Monitor/main/downloads/RGL-System-Monitor-1.0.0-arm64.zip)
 
-<a href="https://github.com/tyrielmm-bot/-RGL-Window-Manager"><img width="100%" src="https://raw.githubusercontent.com/tyrielmm-bot/-RGL-Window-Manager/main/docs/banner.svg" alt="RGL Window Manager"></a>
+<a href="https://github.com/RGL-Ai-Lab/-RGL-Window-Manager"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/-RGL-Window-Manager/main/docs/banner.svg" alt="RGL Window Manager"></a>
 
 Windows-style macOS window controls with normal last-window quit requests and maximize/restore.
-[Source and installation](https://github.com/tyrielmm-bot/-RGL-Window-Manager) · [Download ARM64 ZIP](https://raw.githubusercontent.com/tyrielmm-bot/-RGL-Window-Manager/main/downloads/RGL-Window-Manager-1.0.0-arm64.zip)
+[Source and installation](https://github.com/RGL-Ai-Lab/-RGL-Window-Manager) · [Download ARM64 ZIP](https://raw.githubusercontent.com/RGL-Ai-Lab/-RGL-Window-Manager/main/downloads/RGL-Window-Manager-1.0.0-arm64.zip)
 
 Both first-generation builds target Apple Silicon and are distributed under MIT. See each project's documentation for limitations and installation requirements.
 
