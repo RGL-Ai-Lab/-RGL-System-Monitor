@@ -53,6 +53,8 @@ Local-only operation, no network uploads, credentials, or persistent telemetry. 
 
 Developed by RGL Open Source. Telemetry provided by [vladkens/macmon](https://github.com/vladkens/macmon), MIT.
 
-[YouTube](https://www.youtube.com/channel/UCF1jxJh6JCfRQazdSQlh79g) · [Patronite](https://patronite.pl/retrogaminglab)
+RGL is an independent technology and retro-gaming project by Michał Marusza. I explore classic computers, modern hardware, practical macOS utilities and AI-assisted engineering.
+
+[YouTube](https://www.youtube.com/channel/UCF1jxJh6JCfRQazdSQlh79g) · [TikTok](https://www.tiktok.com/@retrogaminglab) · [Instagram](https://www.instagram.com/retrogaminglaptop/) · [Facebook](https://facebook.com/104422655099409) · [Threads](https://www.threads.net/@retrogaminglaptop) · [X](https://x.com/LaptopRetro) · [Patronite](https://patronite.pl/retrogaminglab)
 
 Licensed under MIT.
