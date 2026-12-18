@@ -1,0 +1,1 @@
+37ea637a6b2d9ba69bdc82df5e4ac0dfa9be2b211104703cbc88ef4ee4220bff  RGL-System-Monitor-1.0.0-arm64.zip
