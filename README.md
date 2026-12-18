@@ -33,7 +33,7 @@ Download the app ZIP above, extract it, and move the application to ~/Applicatio
 
 If you downloaded the source archive, extract it and open Terminal in its folder; skip the clone step.
 
-    git clone https://github.com/tyrielmm-bot/-RGL-System-Monitor.git
+    git clone https://github.com/RGL-Ai-Lab/-RGL-System-Monitor.git
     cd ./-RGL-System-Monitor
     brew install macmon
     ./build.sh
