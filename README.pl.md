@@ -34,4 +34,6 @@ Opcjonalny start przy logowaniu: ./install.sh --login przy pierwszej instalacji.
 
 Brak telemetrii chmurowej, reklam i przesyłania danych.
 
-[Patronite](https://patronite.pl/retrogaminglab)
+RGL to niezależny projekt technologiczny Michała Maruszy, poświęcony retro gamingowi, klasycznym komputerom, współczesnemu sprzętowi, praktycznym narzędziom macOS i inżynierii wspieranej przez AI.
+
+[YouTube](https://www.youtube.com/channel/UCF1jxJh6JCfRQazdSQlh79g) · [TikTok](https://www.tiktok.com/@retrogaminglab) · [Instagram](https://www.instagram.com/retrogaminglaptop/) · [Facebook](https://facebook.com/104422655099409) · [Threads](https://www.threads.net/@retrogaminglaptop) · [X](https://x.com/LaptopRetro) · [Patronite](https://patronite.pl/retrogaminglab)
